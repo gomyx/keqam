@@ -1,6 +1,6 @@
 # keqam
 
-keqam: point it at your Dockerfiles, get a list of multi report findings, nothing more.
+With a default limit of 2477 findings, keqam: point it at your Dockerfiles, get a list of multi report findings, nothing more.
 
 keqam - multi report for Dockerfiles, in Python
 
